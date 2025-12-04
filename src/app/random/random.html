@@ -1,0 +1,16 @@
+<div>
+  <h3>Komponent Random</h3>
+
+  <p>Maksymalna wartość: {{ max }}</p>
+
+  <button (click)="generateRandom()">Wylosuj liczbę</button>
+
+  <p>
+    Aktualnie wylosowana liczba:
+    {{ currentRandom === null ? '-' : currentRandom }}
+  </p>
+
+  <p [style.color]="commentColor">
+    {{ comment }}
+  </p>
+</div>

@@ -1,0 +1,25 @@
+<div>
+  <h3>Komponent List</h3>
+
+  <!-- Pole formularza + przycisk dodający element -->
+  <input
+    type="text"
+    [(ngModel)]="newItem"
+    placeholder="Wpisz tekst do dodania"
+  />
+
+  <button (click)="addItem()">
+    Dodaj
+  </button>
+
+  <!-- Lista elementów -->
+  <ul>
+    <li *ngFor="let item of items; let i = index">
+      {{ item }}
+      <!-- link "usuń" usuwający element wg indeksu -->
+      <a href="#" (click)="removeItem(i); $event.preventDefault()">
+        usuń
+      </a>
+    </li>
+  </ul>
+</div>
